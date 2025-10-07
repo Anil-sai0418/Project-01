@@ -1,11 +1,11 @@
-import { Button } from "@/components/ui/button"
+import React from 'react';
 
-function Anil() {
-  return (
-    <div className="flex min-h-svh flex-col items-center justify-center">
-      <Button>Click me</Button>
-    </div>
-  )
+function Greet(props) {
+    return <h1>Hello, {props.name}!</h1>;
 }
 
-export default Anil
+function App() {
+    return <Greet name="John" />;
+}
+
+export default App;

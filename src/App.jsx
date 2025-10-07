@@ -1,28 +1,18 @@
-
-
-import './App.css'
-import { ModeToggle } from './components/mode-toggle'
-import Rochu from './Racha'
-
-
-import Anil from './ui/Button'
-import { CardDemo } from './ui/login'
+import React, { useState } from 'react';
+import Parent from './ui/parent';
 
 function App() {
-
+  const [message, setMessage] = useState("Hello World!");
 
   return (
-    <div className='h-screen w-full bg-green-200 text-white'> 
-    
-    
-    <Anil/>
-    <CardDemo/>
-    <ModeToggle/>
-    <p className='text-black'>hello</p>
-    <Rochu/>
-    
+    <div style={{ textAlign: "center", marginTop: "50px" }}>
+      <h1>{message}</h1>
+      <button onClick={() => setMessage("Welcome to React!")}>
+        Click Me!
+      </button>
+      {/* <Parent/> */}
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
